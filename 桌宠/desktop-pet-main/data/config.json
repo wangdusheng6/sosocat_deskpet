@@ -1,0 +1,43 @@
+{
+  "name": "豆豆猫",
+  "theme": {
+    "accent": "#ffebeb",
+    "accent_d": "#736d6d",
+    "header": "#ffffff",
+    "header_d": "#b8b8b8",
+    "header_fg": "#15110d",
+    "header_fg2": "#3a342b",
+    "btnA": "#ffffff",
+    "btnA_l": "#ffffff",
+    "btnB": "#ffffff",
+    "btnB_l": "#ffffff",
+    "bar_food": "#ffffff",
+    "bar_mood": "#ffffff",
+    "bar_energy": "#ffffff",
+    "d_food": "#ffffff",
+    "d_mood": "#ffffff",
+    "d_energy": "#ffffff",
+    "user_bubble": "#ffffff",
+    "user_fg": "#15110d",
+    "text": "#eafaf0"
+  },
+  "mic": {
+    "苹果": "apple",
+    "饭团": "riceball",
+    "蛋糕": "cake",
+    "草莓": "strawberry",
+    "饼干": "cookie",
+    "牛奶": "milk",
+    "玩球": "ball",
+    "抱玩偶": "teddy",
+    "跳舞": "note",
+    "吹泡泡": "bubbleicon",
+    "放风筝": "kite",
+    "放虫子": "bug",
+    "雷霆战机": "shooter",
+    "睡觉": "moon",
+    "散步": "walk",
+    "晒太阳": "sunicon",
+    "泡澡": "bathmini"
+  }
+}
